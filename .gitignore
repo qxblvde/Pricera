@@ -1,0 +1,12 @@
+.idea/
+.vs/
+appsettings.Local.json
+.docker-no-creds/
+.keys/
+tools/
+bin/
+dist/
+coverage.out
+.env
+backups/
+.DS_Store

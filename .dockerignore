@@ -1,0 +1,9 @@
+**/bin/
+.docker-no-creds/
+.git/
+.idea/
+.vs/
+
+bin/
+dist/
+.env

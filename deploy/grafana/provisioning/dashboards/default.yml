@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: Pricera
+    folder: Pricera
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
