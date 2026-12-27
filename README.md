@@ -46,4 +46,4 @@ Pricera сохраняет новую цену, историю и событие
 docker compose up -d --build
 ```
 
-[Правила расчёта](internal/domain/pricing.go) · [Контракт gRPC](api/pricesv1/prices.proto) · [Тесты в Docker](tests/fault-injection/README.md)
+[Правила расчёта](internal/domain/pricing.go) · [Контракт gRPC](api/pricesv1/prices.proto)
